@@ -1,0 +1,6 @@
+[project]
+name = "mcp-doc-server"
+version = "0.1.0"
+description = "Document MCP server from the Anthropic 'Introduction to MCP' course"
+requires-python = ">=3.10"
+dependencies = ["mcp[cli]>=1.0.0,<2"]
