@@ -22,4 +22,4 @@ Three test issues were created with `gh`, then listed through the MCP server in 
 
 Note: Claude Code's `local` MCP registration is tied to the folder where `claude mcp add-json` ran, so the check must run from the original `mcp-github-evidence` folder.
 
-Screenshot of Tool B (Inspector web UI, same mcp.json) running `list_issues` successfully: `toolB-inspector-ui-list_issues.jpg`.
+Screenshot of Tool B (Inspector web UI, same mcp.json) running `list_issues` successfully: `toolB-inspector-ui-list_issues.jpg`. It shows issues #3, #2 and #1 with their titles and state, and the message log shows `TOOLS/CALL list_issues` OK. To fit all three on screen, the other fields of each issue were collapsed using the editor's fold feature (the gaps in the line numbers); the data itself is unchanged.
