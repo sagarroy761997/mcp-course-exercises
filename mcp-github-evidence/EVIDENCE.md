@@ -11,3 +11,13 @@ Shared config: `mcp.json` (identical `mcpServers.github` entry used by both tool
 
 Note: the first Tool A attempts failed with "OAuth session expired"; after re-login the call succeeded. DSA has no issues, so both tools show an empty result that matches `gh issue list`.
 Docker was not running, so the npx server was used instead of the Docker image.
+
+## Round 2: non-empty result (repo sagarroy761997/mcp-course-exercises)
+Three test issues were created with `gh`, then listed through the MCP server in both tools:
+
+| Tool | Result | Log |
+|---|---|---|
+| Claude Code (`claude -p`, `list_issues` only) | 3 issues: #1, #2, #3 | toolA-claude-code-issues.log |
+| MCP Inspector CLI (same `mcp.json`) | 3 issues: #3, #2, #1 | toolB-inspector-issues.log |
+
+Note: Claude Code's `local` MCP registration is tied to the folder where `claude mcp add-json` ran, so the check must run from the original `mcp-github-evidence` folder.
