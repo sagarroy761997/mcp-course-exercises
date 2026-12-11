@@ -21,3 +21,5 @@ Three test issues were created with `gh`, then listed through the MCP server in 
 | MCP Inspector CLI (same `mcp.json`) | 3 issues: #3, #2, #1 | toolB-inspector-issues.log |
 
 Note: Claude Code's `local` MCP registration is tied to the folder where `claude mcp add-json` ran, so the check must run from the original `mcp-github-evidence` folder.
+
+Screenshot of Tool B (Inspector web UI, same mcp.json) running `list_issues` successfully: `toolB-inspector-ui-list_issues.jpg`.
